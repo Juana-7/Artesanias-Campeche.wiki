@@ -1,4 +1,4 @@
-# ``* ``Requerimientos Funcionales
+# Requerimientos Funcionales
 ***
 
 El software se manejara de la siguiente manera:
