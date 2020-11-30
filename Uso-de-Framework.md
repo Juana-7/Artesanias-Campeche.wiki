@@ -1,21 +1,21 @@
-# Modificación con el uso del Framework "Bulma".
+# Modificación del Framework Foundation con el uso del Framework "Bulma".
 ***
 ### Pantalla de ropa;
 
-* Imagen antes del uso del Framework:
+* Imagen antes del uso del Framework Bulma:
 ![Ropa con Foundation](https://i.ibb.co/vdr0Sh8/Ropa-con-Foundation.png)
 
-* Imagen después con el uso del Framework:
+* Imagen después con el uso del Framework Bulma:
 ![Ropa con Bulma](https://i.ibb.co/McRM7JF/Ropa-con-Bulma.png)
 
 ### Pantalla de Accesorios del Hogar;
 
-* Imagen antes del uso del Framework:
+* Imagen antes del uso del Framework Bulma:
 
 ![Accesorios de Hogar con Foundation](https://i.ibb.co/5RSPRWB/Accesorio-del-Hogar-con-Foundation.png)
 
 
-* Imagen después con el uso del Framework:
+* Imagen después con el uso del Framework Bulma:
 
 ![Accesorios de Hogar con Bulma](https://i.ibb.co/CtbvwXv/Accesorio-del-Hogar-con-Bulma.png)
 
