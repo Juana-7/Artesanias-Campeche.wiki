@@ -1,4 +1,4 @@
-# Páginas modificadas con el uso del Framework "nombre"
+# Páginas modificadas con el uso del Framework "Bulma"
 ***
 Imagen antes del uso del Framework:
 
