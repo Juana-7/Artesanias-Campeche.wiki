@@ -12,6 +12,8 @@
 
 * Imagen antes del uso del Framework:
 
+![Accesorios de Hogar con Foundation](https://i.ibb.co/5RSPRWB/Accesorio-del-Hogar-con-Foundation.png)
+
 
 * Imagen después con el uso del Framework:
 
