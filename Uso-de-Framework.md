@@ -21,3 +21,9 @@
 
 ## 
 ### Comentarios.
+
+* Bryan Campos Suarez.
+aqui va tu comentario.
+
+* Juana Delgado Lara.
+aqui va mi comentario
