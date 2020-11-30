@@ -1,6 +1,6 @@
-# Video donde se explican las diferentes secciones del proyecto
+# Video.
 ***
-
+## En el siguiente video se explicaran las diferentes secciones que contiene el proyecto "Artesanías Campeche":
 * Presentación General.
 * División de las actividades.
 * Infraestructura utilizada.
