@@ -23,7 +23,7 @@
 ### Comentarios.
 
 * Bryan Campos Suarez.
-aqui va tu comentario.
+El framework Bulma resulto un poco mas largo en el codigo de nuestra pagina web que con el framework foundation, aunque la interfaz del bulma me parecio mas dinamica.
 
 * Juana Delgado Lara.
-aqui va mi comentario
+Trabajar con estos frameworks nos ayuda a visualizar con que entorno sera mas optimo trabajar, tal vez debimos intentar usar otro entorno o investigar cual seria el mas factible para nuestras necesidades.
