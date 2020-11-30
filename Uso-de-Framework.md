@@ -14,3 +14,6 @@
 
 
 * Imagen después con el uso del Framework:
+***
+![Accesorios de Hogar con Bulma](https://i.ibb.co/CtbvwXv/Accesorio-del-Hogar-con-Bulma.png)
+
