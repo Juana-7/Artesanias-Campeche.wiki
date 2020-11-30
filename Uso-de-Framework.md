@@ -1,4 +1,4 @@
-# Modificación del Framework Foundation con el uso del Framework "Bulma".
+# Modificación del Framework "Foundation" con el uso del Framework "Bulma".
 ***
 ### Pantalla de ropa;
 
