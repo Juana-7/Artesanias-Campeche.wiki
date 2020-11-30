@@ -1,5 +1,7 @@
-# Páginas modificadas con el uso del Framework "Bulma"
+# Modificación con el uso del Framework "Bulma".
 ***
+### Pantalla de ropa;
+
 Imagen antes del uso del Framework:
 
 
