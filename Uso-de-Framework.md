@@ -6,7 +6,7 @@
 
 
 * Imagen después con el uso del Framework:
-
+![Ropa con Bulma](https://i.ibb.co/McRM7JF/Ropa-con-Bulma.png)
 
 ### Pantalla de Accesorios del Hogar;
 
