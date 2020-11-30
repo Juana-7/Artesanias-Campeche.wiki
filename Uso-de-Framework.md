@@ -5,4 +5,4 @@
 Imagen antes del uso del Framework:
 
 
-Imagen con el uso del Framework:
+Imagen después con el uso del Framework:
