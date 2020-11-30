@@ -6,6 +6,7 @@
 * Infraestructura utilizada.
 * Demostración de la funcionalidad de la Aplicación.
 
+
 Realizado por:
 Bryan Gabriel Campos Suarez.
 Juana de los Ángeles Delgado Lara.
